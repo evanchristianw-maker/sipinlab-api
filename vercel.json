@@ -1,7 +1,7 @@
 {
     "version": 2,
     "framework": null,
-    "installCommand": "composer install --no-dev --optimize-autoloader",
+    "installCommand": "echo 'skip npm install'",
     "buildCommand": "echo 'skip vite build'",
     "outputDirectory": "public",
     "functions": {
