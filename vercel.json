@@ -1,7 +1,8 @@
 {
     "version": 2,
     "framework": null,
-    "buildCommand": "",
+    "installCommand": "echo 'skip npm install'",
+    "buildCommand": "echo 'skip vite build'",
     "outputDirectory": "public",
     "functions": {
         "api/index.php": {
